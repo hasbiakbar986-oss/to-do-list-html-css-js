@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikasi To-Do List</title>
+  <link rel="stylesheet" href="4125036_hasbi_style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>LIST TUGAS</h1>
+      <p>Catat dan selesaikan tugasmu satu per satu.</p>
+    </header>
+
+    <form id="taskForm" class="task-form">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Masukkan tugas baru..."
+        autocomplete="off"
+        aria-label="Tugas baru"
+      >
+      <button type="submit">Tambah Tugas</button>
+    </form>
+
+    <section class="task-section">
+      <div class="section-heading">
+        <h2>Daftar Tugas</h2>
+        <span id="taskCount" class="task-count">0 tugas</span>
+      </div>
+      <ul id="taskList" class="task-list">
+        <!-- Tugas akan ditambahkan melalui JavaScript -->
+      </ul>
+      <p id="emptyMessage" class="empty-message">Belum ada tugas</p>
+    </section>
+  </main>
+
+  <script src="4125036_hasbi_script.js"></script>
+</body>
+</html>
